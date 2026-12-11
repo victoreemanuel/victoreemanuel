@@ -2,6 +2,8 @@
 
 Estudante de Engenharia de Software (formado em ADS).
 
+Portfólio: https://portfolio-victor-emanuel.lovable.app
+
 ---
 
 ## 🚀 Projetos em destaque
